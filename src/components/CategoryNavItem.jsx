@@ -1,4 +1,5 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect } from "react";
+// import { useState, useEffect, useCallback } from "react";
 import "./CategoryNavItem.css";
 
 export default function CategoryNavItem(props) {

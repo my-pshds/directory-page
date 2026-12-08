@@ -52,7 +52,7 @@ const { site, title, tagline } = Astro.props;
 						height="24"
 						fill="none"
 						><path
-							stroke="var(--icon-secondary)"
+							stroke="currentColor"
 							stroke-linecap="round"
 							stroke-miterlimit="10"
 							stroke-width="1.5"
@@ -204,14 +204,12 @@ const { site, title, tagline } = Astro.props;
   }
   .theme-toggle {
     z-index: 999;
-    --icon-fill: var(--icon-secondary);
-    --icon-fill-hover: var(--icon-secondary);
     width: var(--spacing-09);
     height: var(--spacing-09);
     background: none;
     border: none;
     padding: var(--spacing-00);
-    color: var(--icon-secondary);
+    color: var(--text-secondary, #1e2f03);
     cursor: pointer;
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
@@ -219,11 +217,6 @@ const { site, title, tagline } = Astro.props;
     justify-content: center;
     align-items: center;
     border-radius: var(--spacing-02);
-
-    @nest [data-theme="dark"] & {
-      --icon-fill: var(--icon-secondary);
-      --icon-fill-hover: var(--icon-secondary);
-    }
   }
   .footer p{
     padding-bottom: var(--spacing-05);
